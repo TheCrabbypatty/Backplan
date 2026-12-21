@@ -54,9 +54,9 @@ node test.js
 All dates are handled in UTC internally so time zones and daylight saving
 never shift a work day.
 
-## AI use disclosure
+## AI Use Disclosure
 
 AI tools were used during development for code generation, testing, and
 writing, as allowed by Cosmo Hacks rules. The project idea, scope, and
-final decisions are the author's, and the author can explain how every
+final decisions are the author's (TheCrabbypatty), and the author (TheCrabbypatty) can explain how every
 part works.
